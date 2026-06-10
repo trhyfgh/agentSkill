@@ -1,0 +1,1 @@
+base skill, let the local cli agent can use obsidian-cli.

@@ -1,0 +1,3 @@
+display_name: Obsidian CLI
+short_description: Manage project notes, logs, tasks, and knowledge with Obsidian CLI.
+default_prompt: Use my local Obsidian CLI to help manage project notes, project logs, tasks, decisions, and reusable knowledge.
